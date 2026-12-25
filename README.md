@@ -1,4 +1,5 @@
 # Medical-Assistant-by-AOJ
+https://app.notion.com/p/Medical-assistant-by-AOJ-v1-11-43d412f083158040a52cc45e85d49cfa
 # Medical assistant by AOJ (ver 1.11)
 
 진료 중 의사-환자 대화를 실시간으로 녹음하고, **Google Gemini AI**를 활용해 핵심 증상·경과 요약과 **ICD-10 질병분류기호**를 추론하여 **EMR 차트에 자동 입력**해 주는 Windows용 데스크톱 보조 프로그램입니다.
